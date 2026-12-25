@@ -105,6 +105,7 @@ Item {
     screen: root.focusedScreen
     visible: root.active || pill.opacity > 0
     color: "transparent"
+    mask: Region { width: 0; height: 0 }
     exclusionMode: ExclusionMode.Ignore
     WlrLayershell.namespace: "esh-omawispr"
     WlrLayershell.layer: WlrLayer.Overlay
